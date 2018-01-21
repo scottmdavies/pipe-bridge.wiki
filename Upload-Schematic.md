@@ -5,8 +5,8 @@
 + Store in S3 Schematics Bucket
 + Show image in browser
 + Return Image properties
- + Height
- + Width
- + Number of colour channels
+  + Height
+  + Width
+  + Number of colour channels
 
 
