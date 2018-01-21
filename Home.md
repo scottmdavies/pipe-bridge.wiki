@@ -1,3 +1,4 @@
 Welcome to the pipe-bridge wiki!
 
-[Identify-Symbols](Identify-Symbols)
+[Upload Schematic](Upload-Schematic)
+[Identify Symbols](Identify-Symbols)
