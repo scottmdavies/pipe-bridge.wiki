@@ -1,5 +1,3 @@
-## OpenCV Reference
-
 ### Template Matching
 
 + Slides template image over input image
