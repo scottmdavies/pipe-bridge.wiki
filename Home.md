@@ -1,6 +1,6 @@
 Welcome to the pipe-bridge wiki!
 
-Project Sequence
+Project Steps
 
 1. [Upload Schematic](Upload-Schematic)
 2. [Identify Symbols](Identify-Symbols)
